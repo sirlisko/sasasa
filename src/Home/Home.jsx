@@ -36,7 +36,7 @@ const Home = () => {
       <div className={styles.cards}>
         <Card
           className="kubi"
-          address="Kubi SoundLab,Milan+IT"
+          address="Kubi SoundLab, Milano"
           street="via Carlo Botta 13, Milano"
           metro="Porta Romana"
           photo={kubiPhoto}
@@ -50,7 +50,7 @@ const Home = () => {
         />
         <Card
           className="menodue"
-          address="Menodue Studio,Milan+IT"
+          address="Menodue Studio, Milano"
           street="via Sannio 4, Milano"
           metro="Lodi"
           photo={menoduePhoto}

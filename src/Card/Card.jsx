@@ -56,8 +56,9 @@ const Card = ({
         title={`${title} map`}
         width="100%"
         height="350"
+        loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
-        src={`https://www.google.com/maps/embed/v1/place?key=${process.env.REACT_APP_GMAP_API}&q=${address}`}
+        src={`https://www.google.com/maps?q=${encodeURIComponent(address)}&output=embed`}
       />
       <a className={styles.cta} href={link}>
         {lang === "it" ? "Vai al sito" : "Visit website"} →
