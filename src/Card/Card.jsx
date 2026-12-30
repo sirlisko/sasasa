@@ -31,10 +31,10 @@ const Card = ({
           </a>
         </h2>
         <div className={styles.social}>
-          <a href={socials.fb}>
+          <a href={socials.fb} aria-label={`${title} Linktree`}>
             <Linktree />
           </a>
-          <a href={socials.in}>
+          <a href={socials.in} aria-label={`${title} Instagram`}>
             <RiInstagramLine />
           </a>
         </div>
