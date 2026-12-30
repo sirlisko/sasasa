@@ -15,7 +15,7 @@ const ContactForm = () => {
               {success && (
                 <p>
                   {lang === "it"
-                    ? "Grazie per contattarci"
+                    ? "Grazie per averci contattato"
                     : "Thanks for getting in touch"}
                   !
                 </p>
