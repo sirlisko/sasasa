@@ -7,7 +7,7 @@ const ContactForm = () => {
   return (
     <div className={styles.wrapper}>
       <div className={styles.container}>
-        <h2>{lang === "it" ? "Contattaci" : "Contact us"}:</h2>
+        <h2>{lang === "it" ? "Contattaci" : "Contact us"}</h2>
         <NetlifyForm name="Contact" action="/thanks" honeypotName="bot-field">
           {({ handleChange, success, error }) => (
             <>
@@ -15,7 +15,7 @@ const ContactForm = () => {
               {success && (
                 <p>
                   {lang === "it"
-                    ? "Grazie per contattarci"
+                    ? "Grazie per averci contattato"
                     : "Thanks for getting in touch"}
                   !
                 </p>
@@ -29,7 +29,7 @@ const ContactForm = () => {
                 </p>
               )}
               <div>
-                <label htmlFor="name">{lang === "it" ? "Nome" : "Name"}:</label>
+                <label htmlFor="name">{lang === "it" ? "Nome" : "Name"}</label>
                 <input
                   type="text"
                   name="name"
@@ -39,11 +39,21 @@ const ContactForm = () => {
                 />
               </div>
               <div>
+                <label htmlFor="email">Email</label>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  onChange={handleChange}
+                  required
+                />
+              </div>
+              <div>
                 <label htmlFor="telefono">
-                  {lang === "it" ? "Telefono" : "Phone"}:
+                  {lang === "it" ? "Telefono (facoltativo)" : "Phone (optional)"}
                 </label>
                 <input
-                  type="text"
+                  type="tel"
                   name="telefono"
                   id="telefono"
                   onChange={handleChange}
@@ -51,10 +61,9 @@ const ContactForm = () => {
               </div>
               <div>
                 <label htmlFor="message">
-                  {lang === "it" ? "Messaggio" : "Message"}:
+                  {lang === "it" ? "Messaggio" : "Message"}
                 </label>
                 <textarea
-                  type="text"
                   name="message"
                   id="message"
                   rows="10"

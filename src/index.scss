@@ -22,6 +22,7 @@
   --color-primary: #F6E6CB;
   --color-kubi: #FFCF03;
   --color-menodue: #B3D728;
+  --color-surface: #35332B;
 }
 
 html,
@@ -43,6 +44,12 @@ a {
   color: currentColor;
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-kubi);
+  outline-offset: 3px;
+}
+
 .logo {
   margin-right: 1rem;
 
@@ -53,9 +60,11 @@ a {
 
   .plettro1,
   .plettro2 {
-    transition: all 1s ease;
     transform-origin: 50% 50%;
-    transition: transform 7s ease;
-    transform: rotate(0deg)
+    transform: rotate(0deg);
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: transform 7s ease;
+    }
   }
 }

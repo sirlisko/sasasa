@@ -1,23 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 
 <head>
   <meta charset="utf-8" />
   <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#000000" />
+  <meta name="theme-color" content="#2D2B24" />
   <meta name="description"
-    content="Sa Sa Sa S.r.l. è una società di Milano che dispone di due studi con sale prova insonorizzate ad affitto orario. Effettua inoltre altri servizi in ambito musicale come registrazioni e noleggio strumentazione. Puoi trovare informazioni aggiornate sui siti web dei nostri studi." />
-  <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    content="Due studi a Milano con sale prova insonorizzate ad affitto orario: Kubì Soundlab e Menodue Studio. Anche registrazioni e noleggio strumentazione." />
+  <link rel="canonical" href="https://sasasasrl.com/" />
+  <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
   <meta property="og:url" content="https://sasasasrl.com/" />
-  <meta property="og:type" content="article" />
-  <meta property="og:title" content="Sa Sa Sa s.r.l." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sa Sa Sa s.r.l." />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:title" content="Sa Sa Sa s.r.l. | Sale prova a Milano" />
   <meta property="og:description"
-    content="Sa Sa Sa S.r.l. è una società di Milano che dispone di due studi con sale prova insonorizzate ad affitto orario. Effettua inoltre altri servizi in ambito musicale come registrazioni e noleggio strumentazione. Puoi trovare informazioni aggiornate sui siti web dei nostri studi." />
-  <meta property="og:image" itemprop="image" content="https://sasasasrl.com/android-chrome-512x512.png" />
+    content="Due studi a Milano con sale prova insonorizzate ad affitto orario: Kubì Soundlab e Menodue Studio. Anche registrazioni e noleggio strumentazione." />
+  <meta property="og:image" content="https://sasasasrl.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sa Sa Sa, sale prova a Milano: una sala di Kubì e una di Menodue" />
+  <meta name="twitter:card" content="summary_large_image" />
   <!--
       manifest.json provides metadata used when your web app is installed on a
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
@@ -32,11 +39,70 @@
       work correctly both with client-side routing and a non-root public URL.
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
-  <title>Sa Sa Sa s.r.l.</title>
+  <title>Sa Sa Sa s.r.l. | Sale prova a Milano</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Sa Sa Sa",
+      "legalName": "SA SA SA S.r.l.",
+      "url": "https://sasasasrl.com/",
+      "logo": "https://sasasasrl.com/android-chrome-512x512.png",
+      "vatID": "IT12364520960",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "via Sannio 4",
+        "postalCode": "20137",
+        "addressLocality": "Milano",
+        "addressCountry": "IT"
+      },
+      "subOrganization": [
+        {
+          "@type": "LocalBusiness",
+          "name": "Kubì Soundlab",
+          "url": "https://www.kubisoundlab.com/",
+          "image": "https://sasasasrl.com/og-image.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "via Carlo Botta 13",
+            "postalCode": "20135",
+            "addressLocality": "Milano",
+            "addressCountry": "IT"
+          },
+          "sameAs": [
+            "https://www.instagram.com/kubi_soundlab/",
+            "https://linktr.ee/kubi_soundlab"
+          ]
+        },
+        {
+          "@type": "LocalBusiness",
+          "name": "Menodue Studio",
+          "url": "https://www.menoduestudio.com/",
+          "image": "https://sasasasrl.com/og-image.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "via Sannio 4",
+            "postalCode": "20137",
+            "addressLocality": "Milano",
+            "addressCountry": "IT"
+          },
+          "sameAs": [
+            "https://www.instagram.com/menoduestudio/",
+            "https://linktr.ee/menodue"
+          ]
+        }
+      ]
+    }
+  </script>
 </head>
 
 <body>
-  <noscript>You need to enable JavaScript to run this app.</noscript>
+  <noscript>
+    <h1>Sa Sa Sa s.r.l.</h1>
+    <p>Due studi a Milano con sale prova insonorizzate ad affitto orario:
+      <a href="https://www.kubisoundlab.com/">Kubì Soundlab</a> e
+      <a href="https://www.menoduestudio.com/">Menodue Studio</a>.</p>
+  </noscript>
   <div id="root"></div>
   <!--
       This HTML file is a template.
@@ -50,6 +116,7 @@
     -->
   <form name="Contact" netlify netlify-honeypot="bot-field" hidden>
     <input type="text" name="name">
+    <input type="email" name="email">
     <input type="text" name="telefono">
     <textarea name="message"></textarea>
   </form>

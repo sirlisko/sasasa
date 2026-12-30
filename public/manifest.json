@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "short_name": "",
+  "name": "Sa Sa Sa s.r.l.",
+  "short_name": "Sa Sa Sa",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -13,7 +13,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
+  "theme_color": "#2D2B24",
+  "background_color": "#2D2B24",
   "display": "standalone"
 }

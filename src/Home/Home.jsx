@@ -2,6 +2,8 @@ import styles from "./Home.module.scss";
 import { ReactComponent as Logo } from "../logo.svg";
 import Card from "../Card/Card";
 import useLang from "../hooks/useLang";
+import kubiPhoto from "../Card/photos/kubi.webp";
+import menoduePhoto from "../Card/photos/menodue.webp";
 
 const Home = () => {
   const lang = useLang();
@@ -24,17 +26,20 @@ const Home = () => {
           </p>
         ) : (
           <p>
-            Sa Sa Sa S.r.l. is a company in Milan. We have two studios with
-            soundproof rehearsal rooms you can rent by the hour. We also provide
-            other services like recordings and equipment rental. You can find
-            updated information on our websites.
+            Sa Sa Sa S.r.l. is a Milan-based company with two studios offering
+            soundproof rehearsal rooms for hourly rental. We also offer
+            recording sessions and equipment rental. For the latest
+            information, visit our studios' websites.
           </p>
         )}
       </div>
       <div className={styles.cards}>
         <Card
           className="kubi"
-          address="Kubi SoundLab,Milan+IT"
+          address="Kubi SoundLab, Milano"
+          street="via Carlo Botta 13, Milano"
+          metro="Porta Romana"
+          photo={kubiPhoto}
           title="Kubì"
           subtitle="Soundlab"
           link="https://www.kubisoundlab.com/"
@@ -45,7 +50,10 @@ const Home = () => {
         />
         <Card
           className="menodue"
-          address="Menodue Studio,Milan+IT"
+          address="Menodue Studio, Milano"
+          street="via Sannio 4, Milano"
+          metro="Lodi"
+          photo={menoduePhoto}
           title="Menodue"
           subtitle="Studio"
           link="https://www.menoduestudio.com/"
