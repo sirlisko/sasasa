@@ -57,6 +57,24 @@
   display: block;
 }
 
+.photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.where {
+  margin: 1rem 0;
+  color: var(--color-primary);
+  font-size: 1rem;
+  line-height: 1.6;
+  strong {
+    font-weight: 600;
+  }
+}
+
 .map {
   display: block;
   border: 0;

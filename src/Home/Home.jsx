@@ -2,6 +2,8 @@ import styles from "./Home.module.scss";
 import { ReactComponent as Logo } from "../logo.svg";
 import Card from "../Card/Card";
 import useLang from "../hooks/useLang";
+import kubiPhoto from "../Card/photos/kubi.webp";
+import menoduePhoto from "../Card/photos/menodue.webp";
 
 const Home = () => {
   const lang = useLang();
@@ -35,6 +37,9 @@ const Home = () => {
         <Card
           className="kubi"
           address="Kubi SoundLab,Milan+IT"
+          street="via Carlo Botta 13, Milano"
+          metro="Porta Romana"
+          photo={kubiPhoto}
           title="Kubì"
           subtitle="Soundlab"
           link="https://www.kubisoundlab.com/"
@@ -46,6 +51,9 @@ const Home = () => {
         <Card
           className="menodue"
           address="Menodue Studio,Milan+IT"
+          street="via Sannio 4, Milano"
+          metro="Lodi"
+          photo={menoduePhoto}
           title="Menodue"
           subtitle="Studio"
           link="https://www.menoduestudio.com/"
