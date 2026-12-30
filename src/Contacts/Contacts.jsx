@@ -39,8 +39,18 @@ const ContactForm = () => {
                 />
               </div>
               <div>
+                <label htmlFor="email">Email</label>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  onChange={handleChange}
+                  required
+                />
+              </div>
+              <div>
                 <label htmlFor="telefono">
-                  {lang === "it" ? "Telefono" : "Phone"}
+                  {lang === "it" ? "Telefono (facoltativo)" : "Phone (optional)"}
                 </label>
                 <input
                   type="tel"
