@@ -10,7 +10,7 @@ const Footer = () => (
     </div>
     <div className={styles.credits}>
       Made with <CgHeart /> by{" "}
-      <a href="https://sirlisko.com">Luca Lischetti (@sirLisko)</a>
+      <a href="https://sirlisko.com">Luca Lischetti (@sirlisko)</a>
     </div>
   </div>
 );

@@ -24,10 +24,10 @@ const Home = () => {
           </p>
         ) : (
           <p>
-            Sa Sa Sa S.r.l. is a company in Milan. We have two studios with
-            soundproof rehearsal rooms you can rent by the hour. We also provide
-            other services like recordings and equipment rental. You can find
-            updated information on our websites.
+            Sa Sa Sa S.r.l. is a Milan-based company with two studios offering
+            soundproof rehearsal rooms for hourly rental. We also offer
+            recording sessions and equipment rental. For the latest
+            information, visit our studios' websites.
           </p>
         )}
       </div>
